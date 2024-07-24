@@ -8,3 +8,8 @@ The first upgrade besides printed mods was a mainboard with silent steppers. For
 The next major update was an E3D Hemera back when it was quite new and difficult to order in Germany.
 
 ![Hemera](https://github.com/user-attachments/assets/0e75943b-a566-4d4c-91b3-77cf1c57a810)
+
+I took a long time to finally mount it to my printer, and have tried many different self-printed part cooling solutions so far. Currently I am using [a dual 5015 fan duct](https://www.thingiverse.com/thing:5155921/files), which might cause problems with underextrusion when running both fans at 100%.
+
+The Hemera is mounted on a metal adapter [like this one](https://amzn.eu/d/0c6fGXkJ).
+
