@@ -10,10 +10,12 @@ The next major update was an E3D Hemera back when it was quite new and difficult
 ![Hemera](https://github.com/user-attachments/assets/0e75943b-a566-4d4c-91b3-77cf1c57a810)
 
 I took a long time to finally mount it to my printer, and have tried many different self-printed part cooling solutions so far. Currently I am using [a dual 5015 fan duct](https://www.thingiverse.com/thing:5155921/files), which might cause problems with underextrusion when running both fans at 100%.
+
 ![FanDuct](https://github.com/user-attachments/assets/a6d50770-9c01-4111-8ad1-61b9777a8774)
 
 
 
 The Hemera is mounted on a metal adapter [like this one](https://amzn.eu/d/0c6fGXkJ).
+
 ![MetalMount](https://github.com/user-attachments/assets/7c09204a-e242-4c92-9359-c323e4beb528)
 
