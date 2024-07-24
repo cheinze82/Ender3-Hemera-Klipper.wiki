@@ -19,3 +19,14 @@ The Hemera is mounted on a metal adapter [like this one](https://amzn.eu/d/0c6fG
 
 ![MetalMount](https://github.com/user-attachments/assets/7c09204a-e242-4c92-9359-c323e4beb528)
 
+Over the last months I upgraded the printer to work with Klipper. This had to be done, since the mainboard I was running up to that point had developed a fault in the extruder stepper driver. Maybe I set a current that was too high for the mainboard to handle?
+
+The UI side of Klipper is running on a [Bananapi M2 Zero](https://wiki.banana-pi.org/Banana_Pi_BPI-M2_ZERO).
+![bananapi](https://github.com/user-attachments/assets/a8a479a7-1de0-4671-8895-5778d7ac1c78)
+
+The hardware is being controlled by a [BIGTREETECH SKR Pico V1.0](https://bttwiki.com/SKR%20Pico.html)
+![BTTSKRPico](https://github.com/user-attachments/assets/65da51a1-1c77-485c-9353-3ac69ac9e6ae)
+
+I chose this combination because I was inspired by the [The 100](https://github.com/MSzturc/the100) printer Build, which is run by the same setup, and which I might also build at some point.
+![](https://raw.githubusercontent.com/MSzturc/the100/main/Build_Photos/Top%20Banner%20Claim%20v2.png)
+
