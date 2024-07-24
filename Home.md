@@ -7,5 +7,4 @@ The first upgrade besides printed mods was a mainboard with silent steppers. For
 
 The next major update was an E3D Hemera back when it was quite new and difficult to order in Germany.
 
-![Ender3](https://github.com/user-attachments/assets/1d236a8d-7580-4519-b25f-43d46774c381)
-
+![Hemera](https://github.com/user-attachments/assets/0e75943b-a566-4d4c-91b3-77cf1c57a810)
