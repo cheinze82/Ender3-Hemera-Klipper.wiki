@@ -26,7 +26,3 @@ The UI side of Klipper is running on a [Bananapi M2 Zero](https://wiki.banana-pi
 
 The hardware is being controlled by a [BIGTREETECH SKR Pico V1.0](https://bttwiki.com/SKR%20Pico.html)
 ![BTTSKRPico](https://github.com/user-attachments/assets/65da51a1-1c77-485c-9353-3ac69ac9e6ae)
-
-I chose this combination because I was inspired by the [The 100](https://github.com/MSzturc/the100) printer Build, which is run by the same setup, and which I might also build at some point.
-![](https://raw.githubusercontent.com/MSzturc/the100/main/Build_Photos/Top%20Banner%20Claim%20v2.png)
-
